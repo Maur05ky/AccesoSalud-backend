@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Reservar Hora - AccesoSalud</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="scripts.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>AccesoSalud</h1>
+  </header>
+
+  <div class="container">
+    <h2>Reservar Hora Médica</h2>
+
+    <label for="comuna">Selecciona tu comuna:</label>
+    <select id="comuna"></select>
+
+    <label for="centro">Selecciona un centro de salud:</label>
+    <select id="centro"></select>
+
+    <label for="doctor">Selecciona un médico/especialista:</label>
+    <select id="doctor"></select>
+
+    <label for="fecha">Selecciona fecha:</label>
+    <input type="date" id="fecha">
+
+    <label for="hora">Selecciona hora:</label>
+    <input type="time" id="hora">
+
+    <button onclick="confirmarHora()">Confirmar Hora</button>
+  </div>
+</body>
+</html>
